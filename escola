@@ -1,0 +1,8 @@
+const botoes= document.queryselectorAll("button")
+
+botoes.forEach(function(botao){
+let texto = botao.queryselector("span");
+if(curtiu===false){
+texto.textcontent++;
+curtiu=false
+}
