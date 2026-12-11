@@ -1,7 +1,7 @@
-const botoes document.querySelectorAll("button"),
+const botoes = document.querySelectorAll("button");
 
-botoes.forEach(function (botao) {
-let curtiu false;
+botoes.forEach(function(botao) {
+let curtiu = false;
 botao.addEventListener("click", botaoClicado);
 function botaoClicado() {
 let texto = botao.querySelector("span");
@@ -13,7 +13,7 @@ texto.textContent--;
  curtiu = false;
 }
 }
-});
+}) ;
 
 const btnTemaEscuro = document.querySelector(".btn-tema-escuro");
 
@@ -23,7 +23,7 @@ function mudaTema() {
 const corpoPagina = document.body;
 if (corpoPagina.classList.contains("tema-escuro")) {
   corpoPagina.classList.remove("tema-escuro");
-} else
+} else{
 corpoPagina.classList.add("tema-escuro"); 
  }
 }
